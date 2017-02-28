@@ -1,2 +1,2 @@
 This is a test
-[[images/testShot.png]]
+![image1](images/testShot.png)
